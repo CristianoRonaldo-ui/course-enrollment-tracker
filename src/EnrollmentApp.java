@@ -14,5 +14,8 @@ public class EnrollmentApp {
         System.out.println("Drop Linh from CISC124: " + enrollment.dropStudent("CISC124", "Linh"));
         System.out.println("Drop Bao from MATH999: " + enrollment.dropStudent("MATH999", "Bao"));
         System.out.println("CISC124 after drop: " + enrollment.getStudents("CISC124"));
+        enrollment.enrollStudent("CISC124", "Linh");
+        System.out.println();
+        enrollment.printReport();
     }
 }
