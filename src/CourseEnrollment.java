@@ -14,4 +14,8 @@ public class CourseEnrollment {
         }
         courses.get(course).add(student);
     }
+
+    public ArrayList<String> getStudents(String course) {
+        return courses.getOrDefault(course, new ArrayList<>());
+    }
 }
