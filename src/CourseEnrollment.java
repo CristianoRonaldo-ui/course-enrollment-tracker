@@ -18,4 +18,11 @@ public class CourseEnrollment {
     public ArrayList<String> getStudents(String course) {
         return courses.getOrDefault(course, new ArrayList<>());
     }
+
+    public boolean dropStudent(String course, String student) {
+        if (!courses.containsKey(course)) {
+            return false;
+        }
+        return courses.get(course).remove(student);
+    }
 }
